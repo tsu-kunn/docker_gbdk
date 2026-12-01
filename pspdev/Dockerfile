@@ -1,8 +1,5 @@
 FROM arm64v8/ubuntu:22.04
 
-ENV https_proxy='http://proxy.nanao.co.jp:8080/'
-ENV http_proxy='http://proxy.nanao.co.jp:8080/'
-
 ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get -y update && apt-get -y upgrade
