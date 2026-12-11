@@ -41,3 +41,10 @@ Docker Imageサイズが 1.47GB あるので容量に注意。
 サンプルは [wii-examples](https://github.com/devkitPro/wii-examples) にあります。 \
 docker image の情報は [ここ](https://hub.docker.com/r/devkitpro/devkitppc) 。 \
 homebrew の情報は [Wii BREW](https://wiibrew.org/wiki/Main_Page)を参照。
+
+## blocksds
+NDSの新しい開発環境で、docker imageが公開されていたので開発環境を構築してみた。 \
+docker compose を使って中に入って作業したり、外からスクリプトを使って実行する。
+
+公式HP  :  [BlocksDS](https://blocksds.skylyrac.net/) 。 \
+サンプル:  [blocksds/sdk/example](https://github.com/blocksds/sdk)  。

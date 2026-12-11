@@ -1,0 +1,28 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        USER_UID: ${UID:-1000}
+        USER_GID: ${GID:-1000}
+    container_name: blocksdsi-app
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+    volumes:
+      # 1. プロジェクトディレクトリ
+      - .:/workspace
+      # 2. Vim の設定・プラグイン
+      - ~/.vimrc:/home/ubuntu/.vimrc
+      - ~/.vim:/home/ubuntu/.vim
+      # 3. vim-lsp-settings で導入済みのサーバー群を共有（追加）
+      - ~/.local/share/vim-lsp-settings:/home/ubuntu/.local/share/vim-lsp-settings
+      - ~/.config/vifm:/home/ubuntu/.config/vifm
+    environment:
+      - LANG=C.UTF-8
+      - TERM=xterm-256color
+
+volumes:
+  cargo-cache:
+
